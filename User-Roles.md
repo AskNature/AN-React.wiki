@@ -79,6 +79,10 @@ These roles are described in more detail below:
 
 * _Update_, _Archive_, and _Delete_ any **admin** user.
 
+# Future Roles
+
+In the future, expect a more nuanced expansion of **participant** and **editor** role types, along with sets of permissions tied to group creation and management.
+
 # Legacy Roles
 
 Note that the legacy site already has a number of existing roles defined, which will _not_ be propagated to the new site. These existing roles include:
