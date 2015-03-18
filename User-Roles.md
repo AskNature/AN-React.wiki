@@ -2,7 +2,7 @@ This document identifies the various roles that may be assigned to AskNature use
 
 # Role Overview
 
-Initially, AskNature is being relaunched with four user roles that each build on the capability of the last: **unregistered**, **participant**, **editor**, and **admin**. Generally, unregistered users are able to view all public content, participants are able to create/edit/archive their own content and create relationships between their content and other public content, editors are able to create, update, and archive _all_ content, and admins are able to do all this plus create/modify/delete users (including role assignment) and delete all content types.
+Initially, AskNature is being relaunched with four user roles that each build on the capability of the last: **unregistered**, **participant**, **editor**, and **admin**. Generally, **unregistered** users are able to view all public content, **participants** are able to create/edit/archive their own content and create relationships between their content and other public content, **editors** are able to create, update, and archive _all_ content, and **admins** are able to do all this plus create/modify/delete users (including role assignment) and delete all content types.
 
 These roles are described in more detail below:
 
