@@ -1,6 +1,4 @@
-# AskNature README
-
-## The Stack
+# The Stack
 
 | Product | Version | What it does | How we use it |
 |---|---|---|---|
