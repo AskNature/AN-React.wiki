@@ -36,8 +36,8 @@
 | nodemailer ||||
 | nodemailer-sendgrid-transport ||||
 | object-assign ||||
-| oriento ||||
-| passport ||||
+| [Oriento](https://github.com/codemix/oriento) |  | Official node.js driver for OrientDB. Fast, lightweight, uses the binary protocol—which happens to be the fastest option available. | Oriento lets our Node application talk to the database in the most efficient way possible. |
+| Passport | 0.2.1 |Passport is authentication middleware for Node.js. Extremely flexible and modular, Passport can be unobtrusively dropped in to any Express-based web application. A comprehensive set of strategies support authentication using a username and password, Facebook, Twitter, and more.|Passport provides authentication and session management for users with AskNature accounts as well as Google, Twitter, Facebook, and LinkedIn.|
 | passport-facebook ||||
 | passport-google-oauth ||||
 | passport-linkedin-oauth2 ||||
@@ -54,24 +54,33 @@
 | serve-favicon ||||
 | superagent ||||
 | **Bower Components** ||||
-| Flux ||||
-| React.js ||||
-| Bootstrap ||||
-| etc... ||||
-| **Automation & Testing** ||||
+| consolelog ||||
+| html5shiv ||||
+| modernizr ||||
+| normalize.css ||||
+| es5-shim ||||
+| bootswatch-dist ||||
+| pace ||||
+| animate.css ||||
+| components-font-awesome ||||
+| **Dev Dependencies** ||||
+| bower ||||
+| browserify ||||
+| connect-livereload ||||
+| deamdify ||||
 | Grunt ||||
-| Minifyify ||||
-| Browserify ||||
-| KSS ||||
-| Imagemin ||||
-| Test Runner ||||
+| imagemin ||||
+| include-all ||||
+| jshint ||||
 | Karma ||||
-| Connect-Livereload ||||
-| Include-all ||||
-| JSHint ||||
-| JSDoc ||||
-| **Authentication & Security** ||||
-| Passport | 0.2.1 |Passport is authentication middleware for Node.js. Extremely flexible and modular, Passport can be unobtrusively dropped in to any Express-based web application. A comprehensive set of strategies support authentication using a username and password, Facebook, Twitter, and more.|Passport provides authentication and session management for users with AskNature accounts as well as Google, Twitter, Facebook, and LinkedIn.|
-| **Database Drivers** ||||
-| [Oriento](https://github.com/codemix/oriento) |  | Official node.js driver for OrientDB. Fast, lightweight, uses the binary protocol—which happens to be the fastest option available. | Oriento lets our Node application talk to the database in the most efficient way possible. |
+| karma-chai ||||
+| karma-mocha ||||
+| karma-phantomjs-launcher ||||
+| kss ||||
+| minifyify ||||
+| react-bootstrap ||||
+| rimraf ||||
+| time-grunt ||||
+| underscore.string ||||
 | **External Services** ||||
+| Jenkins ||||
