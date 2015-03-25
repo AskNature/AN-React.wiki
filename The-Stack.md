@@ -19,17 +19,7 @@
 | cookie ||A basic cookie parser and serializer. It doesn't make assumptions about how you are going to deal with your cookies. It basically just provides a way to read and write the HTTP cookie headers.||
 | cookie-parser ||Parse Cookie header and populate req.cookies with an object keyed by the cookie names. Optionally you may enable signed cookie support by passing a secret string, which assigns req.secret so it may be used by other middleware.||
 | director ||A routing library that works in both the browser and node.js environments with as few differences as possible. Simplifies the development of Single Page Apps and Node.js applications. Dependency free (doesn't require jQuery or Express, etc).||
-| ejs ||Embedded JavaScript templates. 
-Control flow with <% %>
-Escaped output with <%= %>
-Unescaped raw output with <%- %>
-Trim-mode ('newline slurping') with -%> ending tag
-Custom delimiters (e.g., use '' instead of '<% %>')
-Includes
-Client-side support
-Static caching of intermediate JavaScript
-Static caching of templates
-Complies with the Express view system||
+| ejs ||Embedded JavaScript templates.||
 | [Express.js](http://express.js) |  | Officially, Express.js is a "Fast, unopinionated, minimalist web framework for Node.js." [This article](http://evanhahn.com/understanding-express/) provides a much more nuanced overview and is a great primer for Node & Express. | Express adds a framework on top of Node that AskNature uses for routing, request handling, and a bunch of other cool stuff. |
 | express-session ||Simple session middleware for Express.||
 | flux ||An application architecture based on a unidirectional data flow.||
