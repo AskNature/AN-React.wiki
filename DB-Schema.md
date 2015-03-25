@@ -29,7 +29,7 @@
  * @ContentStatus (Content Status)
  * @UserStatus (User Status)
 * @Meta
- * @Occupations
+ * @Sectors
 
 ## Edges (@E)
 
@@ -72,5 +72,6 @@
 * @HasStatus (Has Status)
  * @HasFlag (Has Flag)
 * @HasMeta (Has Meta)
+ * @InSector (In Sector)
  * @InterestedIn (Interested In)
 
