@@ -65,7 +65,8 @@
  * @AddedFlag (Added Flag)
  * @AddedFriend (Added Friend)
  * @CollaboratedOn (Collaborated On)
-* @HasMeta (Has Meta)
- * @HasStatus (Has Status)
- * @InterestedIn (Interested In)
+* @HasStatus (Has Status)
  * @HasFlag (Has Flag)
+* @HasMeta (Has Meta)
+ * @InterestedIn (Interested In)
+
