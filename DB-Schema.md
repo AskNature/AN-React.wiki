@@ -1,3 +1,11 @@
+# OrientDB Schema
+
+AskNature's implementation of OrientDB consists of a graph made up of *Vertices* (commonly known as _nodes_) connected by *Edges* (commonly known as _relationships_). 
+
+Each _@class_ of vertex and edge has a parent @class that contains similar @classes and can be used for bulk operations. The unordered list below indicates these parent/child relationships via indentation.
+
+Each vertex @class may be connected to other vertex @classes by one or more predefined edge @classes. This edge map is too complex to share in this document, and may be viewed in [this public Google Sheet](https://docs.google.com/spreadsheets/d/1-wtCMfvhUSHrpEjPlkRNkJfkbxqmM33tWqEOxoL0wlo/edit?usp=sharing). 
+
 ## Vertices (@V)
 
 * @Systems
