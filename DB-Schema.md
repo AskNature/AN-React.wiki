@@ -15,13 +15,55 @@
  * @Sources (Research & Reports)
  * @Citations
  * @Teams (Labs & Teams)
+* @Comments
+ * @InspiredIdeas (Inspired Ideas)
 * @Media
  * @Images
  * @Diagrams
  * @Multimedia
-* @Users
+* @Users (these sub-classes need to be discussed & resolved)
+ * @LegacyUsers
+ * @PassportUsers
 * @Meta
  * @Status
-  * @ContentStatus (Content Status)
-  * @UserStatus (User Status)
+    * @ContentStatus (Content Status)
+    * @UserStatus (User Status)
  * @Occupations
+
+## Edges (@E)
+
+* @HasSystem (Has System)
+ * @HasBSystem (Has Biological System)
+ * @HasDSystem (Has Designed System)
+* @HasConcept (Has Concept)
+ * @HasContext (Has Context)
+ * @HasFunction (Has Function)
+ * @HasMechanism (Has Mechanism)
+ * @InCollection (In Collection)
+* @References
+ * @InspiredBy (Inspired By)
+ * @BuiltOn (Built On)
+ * @FeaturedIn (Featured In)
+ * @StudiedBy (Studied By)
+ * @OfInterestTo (Of Interest To)
+* @HasMedia (Has Media)
+ * @FeaturedImage (Featured Image)
+* @ChildOf (Child Of)
+ * @ChildSystemOf (Child System Of)
+* @Contributed
+ * @AddedComment
+ * @AddedContent
+    * @AddedMedia
+    * @AddedSystem
+    * @AddedStrategy
+    * @AddedConcept
+        * @AddedCollection
+    * @AddedReference
+ * @AddedEdge
+    * @AddedToCollection
+ * @AddedFlag
+* @HasMeta
+ * @HasStatus
+ * @InterestedIn
+ * @HasFlag
+
