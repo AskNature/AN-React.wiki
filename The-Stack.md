@@ -25,9 +25,7 @@
 | flux ||An application architecture based on a unidirectional data flow.||
 | form-serialize ||This module is based on ideas from jQuery serialize and the Form.serialize method from the prototype library. form-serialize supports two output formats, url encoded (default) or hash (js objects).||
 | griddle-react ||Griddle is a simple grid Component for use with React. It depends on underscore.js and React.||
-| intl ||Google have an implementation of this API that is available in recent versions of V8 and Chrome/Chromium 24 and later. Mozilla also have a working implementation in the current Firefox nightly builds.
-
-Intl.js fills the void of availability for this API. It will provide the framework as described by the specification, so that developers can take advantage of the native API in environments that support it, or Intl.js for legacy or unsupporting environments.||
+| intl ||Google have an implementation of this API that is available in recent versions of V8 and Chrome/Chromium 24 and later. Mozilla also have a working implementation in the current Firefox nightly builds. Intl.js fills the void of availability for this API. It will provide the framework as described by the specification, so that developers can take advantage of the native API in environments that support it, or Intl.js for legacy or unsupporting environments.||
 | keymirror ||A simple utility for creating an object with values equal to its keys. Identical to react/lib/keyMirror||
 | lodash ||The modern build of lodash exported as Node.js/io.js modules. A JavaScript utility library delivering consistency, modularity, performance, & extras.||
 | lusca ||Web application security middleware for Express.||
