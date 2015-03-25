@@ -47,6 +47,9 @@
  * @FeaturedIn (Featured In)
  * @StudiedBy (Studied By)
  * @OfInterestTo (Of Interest To)
+* @HasFeedback
+ * @HasInspiredIdea
+ * @HasComment
 * @HasMedia (Has Media)
  * @FeaturedImage (Featured Image)
 * @ChildOf (Child Of)
