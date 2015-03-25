@@ -44,6 +44,7 @@
 * @References
  * @InspiredBy (Inspired By)
  * @BuiltOn (Built On)
+ * @HasCitation (Has Citation)
  * @FeaturedIn (Featured In)
  * @StudiedBy (Studied By)
  * @OfInterestTo (Of Interest To)
