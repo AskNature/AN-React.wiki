@@ -15,8 +15,9 @@
  * @Sources (Research & Reports)
  * @Citations
  * @Teams (Labs & Teams)
-* @Comments
+* @Feeds
  * @InspiredIdeas (Inspired Ideas)
+ * @Comments
 * @Media
  * @Images
  * @Diagrams
@@ -24,10 +25,10 @@
 * @Users (these sub-classes need to be discussed & resolved)
  * @LegacyUsers
  * @PassportUsers
+* @Status
+ * @ContentStatus (Content Status)
+ * @UserStatus (User Status)
 * @Meta
- * @Status
-    * @ContentStatus (Content Status)
-    * @UserStatus (User Status)
  * @Occupations
 
 ## Edges (@E)
