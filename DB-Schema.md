@@ -51,19 +51,20 @@
 * @ChildOf (Child Of)
  * @ChildSystemOf (Child System Of)
 * @Contributed
- * @AddedComment
- * @AddedContent
-    * @AddedMedia
-    * @AddedSystem
-    * @AddedStrategy
-    * @AddedConcept
-        * @AddedCollection
-    * @AddedReference
- * @AddedEdge
-    * @AddedToCollection
- * @AddedFlag
-* @HasMeta
- * @HasStatus
- * @InterestedIn
- * @HasFlag
-
+ * @AddedComment (Added Comment)
+ * @AddedContent (Added Content)
+    * @AddedMedia (Added Media)
+    * @AddedSystem (Added System)
+    * @AddedStrategy (Added Strategy)
+    * @AddedConcept (Added Concept)
+        * @AddedCollection (Added Collection)
+    * @AddedReference (Added Reference)
+ * @AddedEdge (Added Edge)
+    * @AddedToCollection (Added To Collection)
+ * @AddedFlag (Added Flag)
+ * @AddedFriend (Added Friend)
+ * @CollaboratedOn (Collaborated On)
+* @HasMeta (Has Meta)
+ * @HasStatus (Has Status)
+ * @InterestedIn (Interested In)
+ * @HasFlag (Has Flag)
