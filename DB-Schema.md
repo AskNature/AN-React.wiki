@@ -10,7 +10,7 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
 
 * @Systems
  * @BSystems (Biological Systems)
-    * @Communities
+    * @Communities (we'll probably tweak this to utilize ecoregion data)
     * @Populations
     * @Organisms
     * @OrganSystems
