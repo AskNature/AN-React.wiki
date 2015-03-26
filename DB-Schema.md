@@ -10,6 +10,14 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
 
 * @Systems
  * @BSystems (Biological Systems)
+    * @Communities
+    * @Populations
+    * @Organisms
+    * @OrganSystems
+    * @Tissues
+    * @Cells
+    * @Organelles
+    * @Molecules
  * @DSystems (Designed Systems)
 * @Strategies
  * @BStrategies (Biological Strategies)
