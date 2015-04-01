@@ -8,44 +8,44 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
 
 ## Vertices (@V)
 
-* @Systems
- * @BSystems (Biological Systems)
-    * @Communities (we'll probably tweak this to utilize ecoregion data)
-    * @Populations
-    * @Organisms
-    * @OrganSystems
-    * @Tissues
-    * @Cells
-    * @Organelles
-    * @Molecules
- * @DSystems (Designed Systems)
-* @Strategies
- * @BStrategies (Biological Strategies)
- * @DStrategies (Designed Strategies)
-* @Concepts
+* @System
+ * @BSystem (Biological Systems)
+    * @Community (we'll probably tweak this to utilize ecoregion data)
+    * @Population
+    * @Organism
+    * @OrganSystem
+    * @Tissue
+    * @Cell
+    * @Organelle
+    * @Molecule
+ * @DSystem (Designed Systems)
+* @Strategy
+ * @BStrategy (Biological Strategies)
+ * @DStrategy (Designed Strategies)
+* @Concept
  * @Context
  * @FM (Functions & Mechanisms)
- * @Collections
-* @Links
- * @Stories
- * @Sources (Research & Reports)
- * @Citations
- * @Teams (Labs & Teams)
-* @Feeds
- * @InspiredIdeas (Inspired Ideas)
- * @Comments
+ * @Collection
+* @Link
+ * @Story
+ * @Source (Research & Reports)
+ * @Citation
+ * @Team (Labs & Teams)
+* @Feed
+ * @InspiredIdea (Inspired Ideas)
+ * @Comment
 * @Media
- * @Images
- * @Diagrams
+ * @Image
+ * @Diagram
  * @Multimedia
-* @Users (these sub-classes need to be discussed & resolved)
- * @LegacyUsers
- * @PassportUsers
+* @User (these sub-classes need to be discussed & resolved)
+ * @LegacyUser
+ * @PassportUser
 * @Status
  * @ContentStatus (Content Status)
  * @UserStatus (User Status)
 * @Meta
- * @Sectors
+ * @Sector
 
 ## Edges (@E)
 
