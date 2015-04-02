@@ -46,6 +46,8 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @UserStatus (User Status)
 * @Meta
  * @Sector
+* @Info
+* @Ad
 
 ## Edges (@E)
 
