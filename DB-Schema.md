@@ -63,7 +63,8 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @InspiredBy (Inspired By)
  * @BuiltOn (Built On)
  * @HasCitation (Has Citation)
- * @FeaturedIn (Featured In)
+ * @HasSource (Featured In)
+ * @InStory
  * @StudiedBy (Studied By)
  * @OfInterestTo (Of Interest To)
 * @HasFeedback
