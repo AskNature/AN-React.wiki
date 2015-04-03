@@ -26,6 +26,7 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @Context
  * @FM (Functions & Mechanisms)
  * @Collection
+ * @Sector
 * @External
  * @Story
  * @Source (Research & Reports)
@@ -44,8 +45,6 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
 * @Status
  * @ContentStatus (Content Status)
  * @UserStatus (User Status)
-* @Meta
- * @Sector
 * @Info
 * @Ad
 
