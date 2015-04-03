@@ -26,7 +26,7 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @Context
  * @FM (Functions & Mechanisms)
  * @Collection
-* @Link
+* @External
  * @Story
  * @Source (Research & Reports)
  * @Citation
