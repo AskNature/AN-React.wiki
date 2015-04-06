@@ -14,8 +14,8 @@ In addition, the component requires children.
 
 Usage example:
 
-` <Restrict user={user} capability="EditStrategy" deniedComponent={component}>
+``` <Restrict user={user} capability="EditStrategy" deniedComponent={component}>
             <h1>This only appears if you have the 'EditStrategy' capability</h1>
-  </Restrict>`
+  </Restrict>```
 
 ### RestrictOptions
