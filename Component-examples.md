@@ -26,3 +26,9 @@ Usage example:
 _modules/restrictoptions.jsx_
 
 The RestrictOptions component allows its child component to be parametrized based on the capabilities of a user.
+
+Usage example:
+
+    <RestrictOptions user={user} options={{'EditPage': {'options': ['one', 'two', 'three']}, 'OtherPermission': {'options': ['one', 'two']}}}>
+            <Select props=...>
+    </RestrictOptions>
