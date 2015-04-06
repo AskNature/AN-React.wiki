@@ -24,4 +24,5 @@ Usage example:
 
 ### RestrictOptions
 _modules/restrictoptions.jsx_
+
 The RestrictOptions component allows its child component to be parametrized based on the capabilities of a user.
