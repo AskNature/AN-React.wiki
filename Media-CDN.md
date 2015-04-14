@@ -1,6 +1,6 @@
 AskNature stores static media and document uploads on an [Amazon Web Services (AWS) S3](http://aws.amazon.com/s3/) bucket and serves them via an [AWS CloudFront](http://aws.amazon.com/cloudfront/) distribution. 
 
-# Things to know about our S3 bucket
+# Things to know about the S3 bucket
 
 ## Acceptable File Types
 
@@ -38,4 +38,4 @@ AskNature 1.0 automatically produced un-cropped thumbnails of image uploads with
 
 ## Versioning
 
-# Things to know about our CloudFront distribution
+# Things to know about the CloudFront distribution
