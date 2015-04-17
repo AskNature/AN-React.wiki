@@ -21,7 +21,7 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @DSystem (Designed Systems)
 * @Strategy
  * @BStrategy (Biological Strategies)
- * @DStrategy (Designed Strategies)
+ * @IStrategy (Bioinspired Strategies)
 * @Concept
  * @Context
  * @FM (Functions & Mechanisms)
