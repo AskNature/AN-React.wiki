@@ -16,9 +16,9 @@ All new uploads will be routed to a date-specific subdirectory following this st
 
 `uploads/YYYY/MM/DD/filename`
 
-Meanwhile, filenames are changed by the app server to reflect a GMT [epoch timestamp](http://www.epochconverter.com/) and the username of the uploader, followed by the file extension. This method will 1) reduce the risk of filename conflicts, and 2) help administrators track potential issues. For example, a JPG file, `bee.jpg` uploaded by a user with username `johndoe` at 12:00:00 GMT on April 5, 2015 would be renamed `1428235200johndoe.jpg` and ultimately be found at:
+Meanwhile, filenames are changed by the app server to reflect a GMT [epoch timestamp](http://www.epochconverter.com/) and the username of the uploader, followed by the file extension. This method will 1) reduce the risk of filename conflicts, and 2) help administrators track potential issues. For example, a JPG file, `bee.jpg` uploaded by a user with username `johndoe` at 12:00:00 GMT on April 5, 2015 would be renamed `1428235200_johndoe.jpg` and ultimately be found at:
 
-`uploads/2015/04/05/1428235200johndoe.jpg`
+`uploads/2015/04/05/1428235200_johndoe.jpg`
 
 #### Thumbnails
 
