@@ -87,6 +87,7 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @AddedFlag (Added Flag)
  * @AddedFriend (Added Friend)
  * @CollaboratedOn (Collaborated On)
+ * @OnTeam (On Team)
 * @HasStatus (Has Status)
  * @HasFlag (Has Flag)
 * @HasMeta (Has Meta)
