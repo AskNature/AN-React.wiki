@@ -1,6 +1,6 @@
 # OrientDB -> Neo4j
 
-The initial data migration associated with this project was made from the legacy MySQL relational database to a new OrientDB graph database. Thanks to a [new licensing option](http://neo4j.com/startup-program-inquiry/) from Neo4j there is now an option to [migrate again](https://www.safaribooksonline.com/library/view/neo4j-cookbook/9781783287253/ch01s09.html) to a Neo4j Enterprise database. No additional planning has yet occurred regarding the procedure or code changes necessary to do this.
+The initial data migration associated with this project was made from the legacy MySQL relational database to a new OrientDB graph database. Thanks to a [new licensing option](http://neo4j.com/startup-program-inquiry/) from Neo4j there is now an option to [migrate again](https://books.google.com/books?id=WSmzCQAAQBAJ&pg=PA19&lpg=PA19&dq=orientdb+export+to+neo4j&source=bl&ots=ZSi9EZQkx8&sig=l1ryzTDeNOvLAC8Tkn3yw1CDLkw&hl=en&sa=X&ei=mCZuVfj2Dpe2oQTQsYC4CA&ved=0CDQQ6AEwBA#v=onepage&q=orientdb%20export%20to%20neo4j&f=false) to a Neo4j Enterprise database. No additional planning has yet occurred regarding the procedure or code changes necessary to do this.
 
 # MySQL -> OrientDB
 
