@@ -1,4 +1,8 @@
-# Database Migration
+# OrientDB -> Neo4j
+
+The initial data migration associated with this project was made from the legacy MySQL relational database to a new OrientDB graph database. Thanks to a [new licensing option](http://neo4j.com/startup-program-inquiry/) from Neo4j there is now an option to [migrate again](https://www.safaribooksonline.com/library/view/neo4j-cookbook/9781783287253/ch01s09.html) to a Neo4j Enterprise database. No additional planning has yet occurred regarding the procedure or code changes necessary to do this.
+
+# MySQL -> OrientDB
 
 This file documents how data from the AskNature 1.x mySQL database has been mapped to the AskNature 2.x OrientDB database.
 
