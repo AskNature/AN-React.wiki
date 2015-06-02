@@ -12,6 +12,9 @@ See the status of the migration, and how the legacy data schema maps to the new 
 
 ##Process
 
+###Note:
+All ETL files that have already been created exist in [this private repository](https://github.com/AskNature/DB-Migration).
+
 1. Export tables to JSON. It's simplest (easiest to comprehend) if tables without relationship dependencies are exported on their own, and if each relationship type is exported independently. [Read a better description of this concept here](http://www.orientechnologies.com/docs/2.0/orientdb-etl.wiki/Import-from-CSV-to-a-Graph.html#1-export-to-csv).
 2. Delete automated header the JSON plugin adds to top of exported json file. The snipped below should be edited so it starts at the brackets ```[{"id": 1,...```:
 
@@ -238,7 +241,9 @@ See the status of the migration, and how the legacy data schema maps to the new 
 
  ```
 
-5. Finally, run the ETL process from the command line:
+5. Make sure oetl.sh is installed by following [these directions](https://github.com/orienttechnologies/orientdb-etl). 
+
+Finally, run the ETL process from the command line:
  ```
  $ cd bin
  $ ./oetl.sh ../ETL_Direcory/ETLfile.json
