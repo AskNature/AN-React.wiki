@@ -6,6 +6,10 @@ Learn more about the relationships found in the AskNature 1.x schema via [this s
 
 In general, this migration followed the process described in the [Import from a CSV file to a Graph](http://www.orientechnologies.com/docs/2.0/orientdb-etl.wiki/Import-from-CSV-to-a-Graph.html) chapter of the OrientDB documentation. There's also [a good video tutorial at Udemy](https://www.udemy.com/orientdb-getting-started/#/lecture/1998370). After some early trials with CSV and JSON dumps, JSON turned out to be a much easier format to work with.
 
+##Status
+
+See the status of the migration, and how the legacy data schema maps to the new one, in this [public Google Sheet](https://docs.google.com/spreadsheets/d/1-wtCMfvhUSHrpEjPlkRNkJfkbxqmM33tWqEOxoL0wlo/edit?usp=sharing).
+
 ##Process
 
 1. Export tables to JSON. It's simplest (easiest to comprehend) if tables without relationship dependencies are exported on their own, and if each relationship type is exported independently. [Read a better description of this concept here](http://www.orientechnologies.com/docs/2.0/orientdb-etl.wiki/Import-from-CSV-to-a-Graph.html#1-export-to-csv).
