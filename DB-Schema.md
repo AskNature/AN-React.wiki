@@ -12,7 +12,7 @@ Each vertex @class may be connected to other vertex @classes by one or more pred
  * @BSystem (Biological Systems)
     * @Community (we'll probably tweak this to utilize ecoregion data)
     * @Population
-    * @Organism
+    * @Organism (_Note: The migrated dataset represents an incomplete version of the Linnaean taxonomy)
     * @OrganSystem
     * @Tissue
     * @Cell
