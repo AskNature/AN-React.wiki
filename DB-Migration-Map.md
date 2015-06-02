@@ -4,14 +4,14 @@ This page describes the status of the data migration from the legacy AskNature m
 
 ## Key
 
-**Original Table Name:** The name of the source table from the mySQL database.
-**Migration Status:**
+* **Original Table Name:** The name of the source table from the mySQL database.
+* **Migration Status:**
  * **N:** Not marked for migration.
  * **Y:** Marked for migration.
  * **Y✔:** Successfully migrated.
-**New V Class Name/s:** The Vertex class names associated with this data in the OrientDB database.
-**New E Class Name/s:**
-**ETL File:** The most up-to-date ETL File used for this migration.
+* **New V Class Name/s:** The Vertex class names associated with this data in the OrientDB database.
+* **New E Class Name/s:**
+* **ETL File:** The most up-to-date ETL File used for this migration.
 
 
 | Original Table Name | Migration Status | New V Class Name/s | New E Class Name/s | ETL File | Notes |
