@@ -25,6 +25,16 @@ _Step-by-step instructions for contributing content to AskNature 2._
 _Documentation of the technical development process, including stakeholder engagement strategy, for AskNature 2 from January through May 2015. It includes details regarding how the process was conducted, as well as lessons learned and best practices._
 
 [Documentation: AN 2 Technical Development Process]
-(https://drive.google.com/open?id=11lkseHcTkCJ-_o7alX6EkAKaCFqhgXfP5MABpZzmX8w&authuser=0)
+(https://drive.google.com/open?id=11lkseHcTkCJ-_o7alX6EkAKaCFqhgXfP5MABpZzmX8w&authuser=0)  
+[AN 2 Development Process_Documentation folder]( https://drive.google.com/open?id=0B5bu9E7RbIiOfmRZY0lMU3M1cWdYZ3hyT2djMFFPYUhhd3dwZXk4blNCdVRGSFRGYnZfR1E&authuser=0): Associated documents on Google Drive.
 
+##AN 2 Demo Reasoning
+_Documentation on the purpose and reasoning behind the two latest AskNature 2 demos, which are meant to showcase the newest AN 2 content types and features._
 
+[Documentation: AN 2 Demo Reasoning]( https://drive.google.com/open?id=1e1PIlk6PeUk7za3VTkgBMxYw619KI7oj7a3z4LJiuqg&authuser=0)
+
+##Fundraising & Awards
+_Partial documentation of fundraising pursuits for AskNature since 2013._
+
+[Documentation: AskNature Fundraising & Awards]( https://drive.google.com/open?id=1iX8kHuaqaDIlPz-YTX-gCBlFA8OyqP1vo4tqLY1OsyE&authuser=0)  
+[Fundraising&Awards_Documentation folder]( https://drive.google.com/open?id=0B5bu9E7RbIiOfjBENVkxTWVJWV9teXZxOW1USjNTM2dxRUVuOHpOb1BqQW5XcjJyYTJQTFU&authuser=0): Associated documents on Google Drive.
