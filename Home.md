@@ -8,7 +8,7 @@ We are awash in relevant biological literature, but only a tiny percentage of it
 
 ## Aspirational Objectives
 
-At its core, AskNature is intended to serve a unique purpose that isn’t being adequately addressed by other service or product offerings on the market: providing a broad array of people with free and/or inexpensive services that help them answer the question “how would nature solve this?” as they address a variety of technological challenges. 
+At its core, AskNature is intended to serve a unique purpose that isn’t being adequately addressed by other service or product offerings on the market: providing professional and student design teams with affordable and easy-to-use services that help answer the question “how would nature solve this?” as they tackle our species' most pressing sustainability challenges. 
 
 Additional objectives to consider include:
 
@@ -19,7 +19,7 @@ Additional objectives to consider include:
 
 ## Scope
 
-AskNature.org is not intended to be the only tool or information source used by its audience; rather, it is intended to act as a fun and evocative point of inspiration, guidepost, and convener. AskNature is a jumping-off point; it is not an in-depth or metric-oriented research tool. In the same vein, it’s within AskNature’s scope to curate and annotate relevant content available on the internet, but creating original content is not in its purview. Finally, AskNature is not intended to be the only provider of biomimicry-related services and knowledge in the online space, but it is intended to be the premier hub that connects many of these services as it helps its users to “ask nature.”
+AskNature.org is not intended to be the only tool or information source used by its audience; rather, it is intended to act as a fun and evocative point of inspiration, guidepost, and convener. AskNature is a jumping-off point for innovators; it is not an in-depth or metric-oriented research tool. In the same vein, it’s within AskNature’s scope to curate and annotate relevant content available on the internet, but creating original content is not in its purview. Finally, AskNature is not intended to be the only provider of biomimicry-related services and knowledge in the online space, but it is intended to be the premier hub that connects many of these services as it helps its users to ask nature's advice.
 
 ## Historic Context
 
