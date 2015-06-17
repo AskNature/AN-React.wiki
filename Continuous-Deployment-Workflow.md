@@ -2,14 +2,6 @@
 
 This section may have more to do with our internal processes, but I'm including it here now until we find a better spot for it.
 
-## Helpful links as we define this
-
-[Continuous Deployment of Node.js Applications](http://blog.risingstack.com/continuous-deployment-of-node-js-applications/) - October 2014
-
-[10 Deploys a Day - A Case Study of Continuous Delivery at Envato](http://webuild.envato.com/blog/10-deploys-a-day-a-case-study-of-continuous-delivery-at-envato/) - January 2014
-
-[Quora - What is Continuous Integration?](http://www.quora.com/What-is-continuous-integration)
-
 ## Principles
 
 Much of this is pulled from this fantastic presentation from the Envato team: [10 Deploys a Day - A Case Study of Continuous Delivery at Envato](http://webuild.envato.com/blog/10-deploys-a-day-a-case-study-of-continuous-delivery-at-envato/) - January 2014
@@ -29,36 +21,44 @@ _You build it you run it._ Each developer is responsible for ongoing quality ass
 
 *_Fail Fast and Loud_*
 
-## Practices
+## Procedure for Every Feature Addition or Fix
+
+### Resources
 
 Now, in a bit more detail. This process follows [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html), and is a marked departure from the previous [Git-flow](http://nvie.com/posts/a-successful-git-branching-model/) process we used on AskNature 1.x:
 
-1. Start with the story
-2. Flip or no flip?
+1. Start with the user story
+2. Flip or no flip? (feature toggles)
  * Goal to flip everything
 3. Create a branch off master
 4. Write failing test
- * Critical!!
-5. Write code
+ * This is critical (and something that's been lackluster to date)!!
+5. Write/edit code
 6. Run local tests
 7. Run full personal build
 8. Create pull request
  * Github Pull Request
  * This can be done long before branch is ready to be merged
 9. Advertise pull request
+ * Currently requests are automatically advertised via a Slack integration
  * Optional: invite/assign reviewers
+ * Mandatory: summarize user story and how it's solved
+ * Mandatory: indicate whether pull request is ready to be merged
 10. Wait for code review
 11. Merge pull request (with master)
 12. Full master build green
 13. Notify team
 14. Deploy master to production
+ * this happens automatically via a Jenkins integration
 15. Watch system-monitoring tools
+ * system monitoring tools have not been identified or set up yet
 16. Rollback if failed
 17. Rinse and repeat
 
 Optional:
 
 * Deploy to staging
+ * Scott H. has set this up somewhere (docs?)
 * Show product owner
 * Manual test
 
@@ -101,3 +101,11 @@ We use [Grunt](http://gruntjs.com/) to automate tasks like builds, tests, and se
 
 *Centralized Updates*
 Consider an installation of [Hubot](https://hubot.github.com/) on Heroku or our testing server so we can have a centralized activity feed.
+
+## Helpful links
+
+[Continuous Deployment of Node.js Applications](http://blog.risingstack.com/continuous-deployment-of-node-js-applications/) - October 2014
+
+[10 Deploys a Day - A Case Study of Continuous Delivery at Envato](http://webuild.envato.com/blog/10-deploys-a-day-a-case-study-of-continuous-delivery-at-envato/) - January 2014
+
+[Quora - What is Continuous Integration?](http://www.quora.com/What-is-continuous-integration)
