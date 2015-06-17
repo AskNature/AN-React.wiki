@@ -4,7 +4,7 @@ AskNature stores static media and document uploads on an [Amazon Web Services (A
 
 ## Acceptable File Types
 
-## Maxiumum File Sizes
+## Maximum File Sizes
 
 Client-side conditionals limit uploads to 10 MB. If a user attempts to upload a larger file they are alerted that they need to choose a smaller file, and are not presented an option to upload the file.
 
