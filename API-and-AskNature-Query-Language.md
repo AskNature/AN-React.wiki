@@ -29,7 +29,7 @@ AskNature Query Language, or ANQL, is a pattern by which the structure of respon
 
 ### Query
 When performing a query, the most basic information that must be provided is a class to fetch, a masterid, and a list of fields of that class to build out. This will fetch a single record along with all of the fields and relationships specified. The type of an attribute in the fields object is either 'text' or an object that defines the class, structure, and type of a relationship to fetch.
-`
+```
 {
      class: ’Strategy’,
      type: ‘one’,
@@ -70,7 +70,7 @@ When performing a query, the most basic information that must be provided is a c
           }
      }
 }
-`
+```
 ### Response
 `
 {
