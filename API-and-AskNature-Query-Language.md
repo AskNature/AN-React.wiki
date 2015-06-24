@@ -72,7 +72,7 @@ When performing a query, the most basic information that must be provided is a c
 }
 ```
 ### Response
-`
+```
 {
      class: ‘Strategy’,
      masterid: ‘a-masterid’,
@@ -102,4 +102,4 @@ When performing a query, the most basic information that must be provided is a c
      ]
      status: ‘active'
 }
-`
+```
