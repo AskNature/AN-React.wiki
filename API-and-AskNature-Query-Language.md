@@ -4,15 +4,15 @@
 API routes are defined as follows:
 
 API v1:
-/api/:class?limit=x&offset=y
+`/api/:class?limit=x&offset=y`
 
 API v2:
-/api/v2/:class/:masterid
+`/api/v2/:class/:masterid`
 
 API v3:
-/api/v3/search/:query
-/api/v3/anql
-/api/v3/:class/:masterid
+`/api/v3/search/:query`
+`/api/v3/anql`
+`/api/v3/:class/:masterid`
 
 In general, please use the most updated version of the API that will satisfy your requirements.
 
