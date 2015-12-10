@@ -1,0 +1,1 @@
+Core team members may access a list of links and credentials [here](https://github.com/AskNature/AN-Resources/blob/master/AN2.md).
